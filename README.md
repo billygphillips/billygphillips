@@ -4,7 +4,7 @@ Master of Computer Science (AI specialisation), Monash University. Based in Berl
 
 Building at the intersection of AI systems, language, and human behaviour.       
 
-Current Projects                                                                                                        
+## Current Projects                                                                                                        
 
 [Graded Reader Generator](https://github.com/billygphillips/cefr-graded-reader) — Multi-agent LLM pipeline that generates difficulty-controlled fiction for English language learners. Includes a fine-tuned DistilBERT classifier and a calibrated SVM baseline.
                                                                                                                         
